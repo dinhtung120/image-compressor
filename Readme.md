@@ -1,0 +1,1 @@
+npm install sharp fs-extra glob-promise p-limit date-fns
